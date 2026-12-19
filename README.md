@@ -91,7 +91,7 @@ LLM Rerank（DeepSeek 精排）
 ### 1. 环境要求
 
 - **Python 3.11 或 3.12**（不推荐 3.14）
-- **PostgreSQL 16+**（可选，但推荐，SQLite 已被替换）
+- **PostgreSQL 16+**
 - **ffmpeg**（音频处理）
 - macOS / Windows / Linux
 
@@ -127,7 +127,6 @@ psql -c "CREATE USER autopercept PASSWORD 'autopercept';"
 psql -c "CREATE DATABASE autopercept OWNER autopercept;"
 ```
 
-> 如果不配置 PostgreSQL，项目会退回到 SQLite（单用户开发场景也能用）。
 
 ### 5. 配置 `.env`
 
