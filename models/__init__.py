@@ -1,0 +1,1 @@
+"""模型调用层：封装 Qwen 和 Embedding API。"""

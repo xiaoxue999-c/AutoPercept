@@ -1,0 +1,18 @@
+# ============================================================
+# AutoPercept Docker Compose 配置
+# 作用：一键启动应用，面试官可快速体验
+# ============================================================
+
+services:
+  autopercept:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "7860:7860"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+    shm_size: "1gb"
+    restart: unless-stopped
