@@ -98,8 +98,8 @@ LLM Rerank（DeepSeek 精排）
 ### 2. 克隆项目
 
 ```bash
-git clone https://gitee.com/halohalohalo123/duomotaizhinengfenxiagent.git
-cd duomotaizhinengfenxiagent
+git clone [https://gitee.com/halohalohalo123/duomotaizhinengfenxiagent.git](https://github.com/xiaoxue999-c/AutoPercept.git)
+cd AutoPercept
 ```
 
 ### 3. 创建虚拟环境 + 安装依赖
